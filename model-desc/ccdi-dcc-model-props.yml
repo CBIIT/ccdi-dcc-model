@@ -2314,7 +2314,7 @@ PropDefinitions:
       item_type:
         - https://raw.githubusercontent.com/CBIIT/ccdi-dcc-model/refs/heads/main/model-desc/property_yamls/data_category.yml
     Req: true
-    Strict: false
+    Strict: true
     Private: false
   #sequencing_file, imaging_file, clinical_measure_file
   file_type:
