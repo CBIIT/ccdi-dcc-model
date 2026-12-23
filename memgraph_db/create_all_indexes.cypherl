@@ -1,8 +1,8 @@
 // ============================================================================
 // MEMGRAPH INDEX CREATION SCRIPT
 // ============================================================================
-// This script creates all recommended indexes for the CCDI DCC memgraph instance
-// Run this script on the TARGET Memgraph instance.
+// This script when run through the prefect pipeline "daap-db-index-creation"
+// creates all indexes for the CCDI DCC memgraph instance.
 //
 // Includes all edge indexes, label indexes, and label+property indexes
 // ============================================================================
