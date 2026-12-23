@@ -2162,7 +2162,7 @@ PropDefinitions:
         - 'WHO 5th ed. STS Tumor'
         - 'Other'
     Req: true
-    Strict: false
+    Strict: true
     Private: false 
   #diagnosis, sample
   submitted_diagnosis_classification_system:
@@ -2174,7 +2174,6 @@ PropDefinitions:
         Version: "1.00"
     Type: string
     Req: true
-    Strict: false
     Private: false
   #diagnosis, sample
   diagnosis_basis: 
@@ -3982,7 +3981,7 @@ PropDefinitions:
       item_type:
         - https://raw.githubusercontent.com/CBIIT/ccdi-dcc-model/refs/heads/main/model-desc/property_yamls/diagnosis_category.yml
     Req: true
-    Strict: false
+    Strict: true
     Private: false
   #diagnosis
   submitted_diagnosis_category:
@@ -3994,7 +3993,6 @@ PropDefinitions:
         Version: "1.00"
     Type: string
     Req: true
-    Strict: false
     Private: false
   #treatment_response
   treatment_response_id:
